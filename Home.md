@@ -1,1 +1,2 @@
-![CORK Scheme](https://github.com/corkobservatories/corkobservatories.github.io/raw/master/assets/img/corkscheme.jpg){:style="float: right;margin-right: 7px;margin-top: 7px;"} Welcome to the corkobservatories.github.io wiki!
+<img align="right" src="https://github.com/corkobservatories/corkobservatories.github.io/raw/master/assets/img/corkscheme.jpg"> 
+Welcome to the corkobservatories.github.io wiki!
